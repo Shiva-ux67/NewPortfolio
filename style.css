@@ -416,7 +416,7 @@ nav svg {
 }
 
 #name-div h1 {
-    font-size: 8vw;
+    font-size: 5.5vw;
     /* background-color:yellow; */
     margin-right: 2vw;
     display: inline-block;
@@ -463,7 +463,7 @@ nav svg {
 #intro-div h1 {
     word-spacing: 0.2vw;
     letter-spacing: 0.01vw;
-    font-size: 4.4vw;
+    font-size: 3.8vw;
     line-height: 1.3;
     margin-bottom: 1vw;
 }
@@ -556,7 +556,7 @@ nav svg {
     #intro-div h1 {
         word-spacing: 0.6vw;
         letter-spacing: 0.01vw;
-        font-size: 8.2vw;
+        font-size: 6.2vw;
         font-weight: 100;
         line-height: 11.8vw;
     }
